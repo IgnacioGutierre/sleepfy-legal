@@ -158,6 +158,17 @@ nav.back {
 nav.back a { color: var(--text-muted); }
 nav.back a:hover { color: var(--accent); }
 
+nav.langs {
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: -16px 0 28px;
+}
+
+nav.langs a { color: var(--text-muted); }
+nav.langs a:hover { color: var(--accent); }
+nav.langs a[aria-current="page"] { color: var(--text); font-weight: 700; }
+
 footer {
   font-family: var(--sans);
   margin-top: 72px;
@@ -221,3 +232,5 @@ footer {
   .index-links a { font-size: 20px; }
   p, li { font-size: 16px; }
 }
+
+nav.langs.index { margin: 24px 0 0; line-height: 1.9; }
